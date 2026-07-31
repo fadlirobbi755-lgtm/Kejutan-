@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secret Database</title>
+
+<style>
+body{
+    margin:0;
+    background:#000;
+    color:#00ff88;
+    font-family:Consolas, monospace;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+#scan{
+    text-align:center;
+    width:90%;
+    max-width:500px;
+}
+
+.bar{
+    width:100%;
+    height:20px;
+    border:1px solid #00ff88;
+    margin-top:20px;
+}
+
+.fill{
+    width:0%;
+    height:100%;
+    background:#00ff88;
+    animation:loading 4s linear forwards;
+}
+
+@keyframes loading{
+from{width:0%;}
+to{width:100%;}
+}
+
+#result{
+display:none;
+text-align:center;
+animation:fade 1s;
+}
+
+img{
+width:250px;
+border-radius:20px;
+box-shadow:0 0 20px #ff69b4;
+margin-bottom:20px;
+}
+
+h1{
+color:#ff69b4;
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div id="scan">
+<h2>🔒 SECRET DATABASE</h2>
+
+<p>Mencari orang paling spesial...</p>
+
+<div class="bar">
+<div class="fill"></div>
+</div>
+
+<p id="status">Memindai wajah...</p>
+
+</div>
+
+<div id="result">
+
+<img src="FOTO_PACAR.jpg">
+
+<h1>❤️ TARGET DITEMUKAN ❤️</h1>
+
+<p><b>Nama :</b> Sayangku</p>
+
+<p><b>Status :</b> Pemilik seluruh hatiku</p>
+
+<p><b>Tingkat Cantik :</b> 9999/100 ❤️</p>
+
+<p><b>Efek Samping :</b> Bikin seseorang senyum terus setiap hari 🤭</p>
+
+</div>
+
+<script>
+
+setTimeout(()=>{
+document.getElementById("status").innerHTML="Mengambil data...";
+},1500);
+
+setTimeout(()=>{
+document.getElementById("status").innerHTML="Memverifikasi...";
+},3000);
+
+setTimeout(()=>{
+document.getElementById("scan").style.display="none";
+document.getElementById("result").style.display="block";
+},4500);
+
+</script>
+
+</body>
+</html>
